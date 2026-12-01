@@ -150,7 +150,14 @@ export const marqueeB = ['Firebase', 'Django', 'MongoDB', 'Express', 'Python', '
 
 export const journey = [
   {
-    when: '2025 — Present',
+    when: 'May 2026 — Present',
+    title: 'Community Core Team',
+    org: 'SpaceX Super Intelligence, Ahmedabad & Rajkot',
+    text: 'Community volunteer supporting science and technology initiatives.',
+    kind: 'Community',
+  },
+  {
+    when: '2025 — 2026',
     title: 'Organizer',
     org: 'GDG On Campus, Karnavati University',
     text: 'Led end-to-end organization of technical events, developer workshops, and community learning sessions, coordinating logistics, speakers, sponsors, and university administration.',
