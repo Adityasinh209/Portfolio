@@ -28,6 +28,22 @@ export const profile = {
 // and its live demo. Repo facts take precedence over the resume wording.
 export const projects = [
   {
+    // Grok Bot: PORTFOLIO – AI Portfolio Expert
+    name: 'PORTFOLIO BOT',
+    tagline: 'AI Portfolio Expert · AI-Powered Portfolio & Career Assistant',
+    stack: ['Grok BOT', '2D & 3D Portfolios', 'Resume Analysis', 'UI/UX Review', 'Career Guidance', 'Personal Branding'],
+    points: [
+      'AI Portfolio Generation & Personal Branding: Creates 2D and 3D portfolio websites from resumes while presenting achievements, technical skills, and experience.',
+      'Resume Analysis & Portfolio Optimization: Analyzes skills, education, experience, and projects, and suggests design, layout, and UI/UX improvements.',
+      'Career Guidance: Provides honest feedback on professional profiles, identifies skill gaps, and recommends areas for improvement.',
+    ],
+    live: 'https://x.ai/bot/5cTFG-VMUB2ghY9LmH-ej',
+    liveLabel: 'Explore Bot',
+    code: null,
+    image: 'portfolio-ai',
+    hue: 280,
+  },
+  {
     // Repo: Adityasinh209/Ayusutra. README "AyurSutra: AI-Enabled Panchakarma Patient Management".
     // Live site self-titles "AyurSutra — Panchakarma Management System". Separate project from Ayusandhi.
     name: 'Ayusutra',
@@ -117,22 +133,6 @@ export const projects = [
     code: 'https://github.com/Adityasinh209/SharkSwarm',
     image: null,
     hue: 210,
-  },
-  {
-    // Grok Bot: PORTFOLIO – AI Portfolio Expert
-    name: 'PORTFOLIO BOT',
-    tagline: 'AI Portfolio Expert · AI-Powered Portfolio & Career Assistant',
-    stack: ['Grok BOT', '2D & 3D Portfolios', 'Resume Analysis', 'UI/UX Review', 'Career Guidance', 'Personal Branding'],
-    points: [
-      'AI Portfolio Generation & Personal Branding: Creates 2D and 3D portfolio websites from resumes while presenting achievements, technical skills, and experience.',
-      'Resume Analysis & Portfolio Optimization: Analyzes skills, education, experience, and projects, and suggests design, layout, and UI/UX improvements.',
-      'Career Guidance: Provides honest feedback on professional profiles, identifies skill gaps, and recommends areas for improvement.',
-    ],
-    live: 'https://x.ai/bot/5cTFG-VMUB2ghY9LmH-ej',
-    liveLabel: 'Explore Bot',
-    code: null,
-    image: 'portfolio-ai',
-    hue: 280,
   },
 ];
 
