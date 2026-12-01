@@ -299,6 +299,8 @@ section { position: relative; padding: clamp(5rem, 12vw, 10rem) var(--pad); }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .work__track { flex-direction: column; width: auto; }
   .card, .card--end { width: 100%; grid-template-columns: 1fr; min-height: 0; }
+  .card__body { min-width: 0; }
+  .card__title { font-size: clamp(1.75rem, 7.5vw, 2.2rem); }
   .card__media { aspect-ratio: 16 / 10; }
   .card__media::after { background: linear-gradient(0deg, rgba(10,9,15,.85), transparent 45%); }
   .card--end { padding: 2.4rem 1.4rem; }

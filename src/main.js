@@ -48,7 +48,7 @@ function cardHTML(p, i) {
       <ul class="card__points">${p.points.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
       <ul class="chips" aria-label="Tech stack">${p.stack.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
       <div class="card__links">
-        ${ext(p.live, 'Live demo', 'btn btn--sm btn--solid')}
+        ${ext(p.live, p.liveLabel || 'Live demo', 'btn btn--sm btn--solid')}
         ${ext(p.code, 'Code')}
       </div>
     </div>
